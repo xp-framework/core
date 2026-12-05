@@ -7,7 +7,7 @@ XP Framework Core ChangeLog
 
 This major release finally removes the reflection API, which has been in
 its dedicated library since the end of 2020. Multiple refactorings add
-forward compatibility with PHP 8.6.
+full compatibility with PHP 8.6.
 
 ### Heads up!
 
