@@ -61,4 +61,12 @@ class MediaTypesTest {
       [...MediaTypes::default()->byFilename('test.js')]
     );
   }
+
+  #[Test]
+  public function extend() {
+    Assert::equals(
+      'application/php-serialized',
+      MediaTypes::default()->extend(['application/php-serialized' => ['ser']])->templateFor('user.ser')
+    );
+  }
 }

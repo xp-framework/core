@@ -10,7 +10,7 @@ class MediaTypes {
   private $map;
 
   /** @param [:string[]] $map */
-  public function __construct($map= []) {
+  public function __construct(array $map= []) {
     $this->map= $map;
   }
 
@@ -2544,6 +2544,11 @@ class MediaTypes {
       'x-shader/x-vertex' => [],
       'application/octet-stream' => [],
     ]);
+  }
+
+  /** @param [:string[]] $map */
+  public function extend(array $map): self {
+    return new self($map + $this->map);
   }
 
   /**
